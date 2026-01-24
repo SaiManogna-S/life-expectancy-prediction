@@ -12,7 +12,7 @@ import pickle
 # ---------------------------
 @st.cache_data
 def load_data():
-    df = pd.read_csv("C://Users//gorka//Downloads//Life_Expectancy_Dataset.csv")
+    df = pd.read_csv("Life_Expectancy_Dataset.csv")
     df = df.copy()
 
     # Drop irrelevant columns if present
